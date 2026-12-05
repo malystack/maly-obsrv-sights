@@ -1,0 +1,7 @@
+{
+  "catalog": "observability_demo",
+  "account_id": "example-account",
+  "workspace_ids": ["100", "200"],
+  "operator_group": "observability operators",
+  "sources": {}
+}
